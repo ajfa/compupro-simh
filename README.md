@@ -77,6 +77,17 @@ contains compressed sectors, so an image straight out of an ImageDisk capture
 has to be expanded before the simulator will mount it read/write. That action
 is the equivalent of running `IMDU /B` on it.
 
+## Where to look
+
+- <https://bitsavers.trailing-edge.com/pdf/compupro/> - the CompuPro manuals and
+  ROMs. One practical warning: bitsavers returns 403 to anything that does not
+  send a browser user agent, so `curl -A 'Mozilla/5.0'` where a plain `curl`
+  fails. `www.bitsavers.org` goes through that same mirror.
+
+The machine answers `?Not Enough Memory` to any transient program if it is short
+of memory; the manual asks for 192K and up, which is worth setting before
+concluding that something is broken.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The CompuPro software the scripts read is not
