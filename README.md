@@ -92,3 +92,7 @@ concluding that something is broken.
 
 MIT, see [LICENSE](LICENSE). The CompuPro software the scripts read is not
 covered by it and is not included here.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
